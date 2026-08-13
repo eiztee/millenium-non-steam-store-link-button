@@ -1,0 +1,8 @@
+{
+  "$schema": "https://raw.githubusercontent.com/shdwmtr/millennium/main/src/sys/plugin-schema.json",
+  "name": "non-steam-store-link",
+  "common_name": "Non-Steam Store Link",
+  "description": "Adds a 'Find on Steam Store' chip next to Last Played/Playtime for games you've added manually (non-Steam shortcuts).",
+  "version": "1.0.0",
+  "useBackend": false
+}
